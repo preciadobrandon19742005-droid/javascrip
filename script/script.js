@@ -32,7 +32,7 @@ var nombre = "pedro";
 var estatura = 1.75;
 var esSoltero = true;
 var hijo = null;
-var direccion = undefined;
+var direccion = undefined; 
 var paises = ["Argentina", "Brasil", "colombia"];//
 //document.writeln("<br>");
 document.writeln("<h1>manejo de java script</h1>");
@@ -48,4 +48,73 @@ function mostrarNombre() {
 //llamamos a l function
 mostrarNombre()
 document.writeln("<br> nombre" + nombre);
+//fincion que recibe parametros
 
+function sumar(a,b){
+    let resultado;
+    resultado=a+b;
+    return resultado;
+
+}
+//llamamos a la funcion sumar
+
+var suma=sumar(40,50);
+document.write("<br> la suma es: " + suma);
+/* 
+operadores artimeticos:
+
++suma
+-resta
+*multiplicacion
+/ divicion
+% modulo (resta de una divicion)
+++ : incremento 
+-- : decremento
+
+operadores de asignacion:
+
+estos operadores se utiliza para asignar valores a las
+variables
+
+variables:
+
+= : ASIGNACION SIMPLE
++= : asignacion son suma (y += b es equibalente a y=y+b)
+-= : asignacion con resta (y -= b es equivalente a y=y-b)
+=== : igualdad estricta (compaa valor y tipo) 6 === "b")
+
+!= : desigualdad ( compara solo valor)
+> : menor que 
+< : mayor que
+>= : mayor o igual que 
+<= : menor o igual que
+
+operadores logicos:
+estos operadores se utilizan para comparar valores y devuelve un valor booleano (true o false).
+ &&: ADN devuelve true si ambas son verdaderas
+ !! : OR devuelve true si al menos una de las condiciones
+ ! : NOt invierte el valor de una condicion 
+
+ la condicional nos permite ejecutar un bloque de codigo si se cumple una condicion 
+
+*/
+/*la condicional nos permite ejecutar un bloque de codigo si se cumple una condicion
+
+sintaxis: if(condicinal)
+    // bloque de codigo a ejecutar si la condicion es verdadera
+}else{ 
+    // bloque de codigo a jecutar si la condicion es falsa 
+
+*/
+
+//crear un script donde se verifique la edad mayor entre dos personas
+
+var edadElvis =40;
+var edadJustin =29;
+
+if(edadElvis>edadJustin){
+    document.writeln("<br> Elvis es mayor que Justim");
+}else{ 
+    document.writeln("<br> Justin es menor que Elvis");   
+   
+}
